@@ -27,4 +27,4 @@ This setup is tailored for players who want reliable assistance during chaotic h
 ## Trying Out the Build and Paid Access Options
 
 We want you to feel confident before committing to any long-term plans, which is why we offer a 7-day trial key to test the build in live matches. Use this trial period to evaluate performance across different maps and weather conditions. Once you verify that everything meets your expectations, you can easily transition to our paid access options to keep your setup active.
-     
+      
